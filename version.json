@@ -1,4 +1,6 @@
 {
   "version": "3.38.0",
-  "published_at": "2026-12-16T04:51:19Z"
+  "published_at": "2026-12-16T04:51:19Z",
+  "installer_sha256": "243641ca4e4c83601b44045e570687c60ba27052ce603fe8e92ba3e189f9a485",
+  "environment_digest": "c69975f7cc9c6d34"
 }
