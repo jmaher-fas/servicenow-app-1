@@ -1,4 +1,6 @@
 {
   "version": "3.39.1",
-  "published_at": "2026-12-31T15:05:29Z"
+  "published_at": "2026-12-31T15:05:29Z",
+  "installer_sha256": "ef4ab782ac894e2599659487f6df41b40d73eba18ef2b32a3fe93467b99553d7",
+  "environment_digest": "532c6f0a58e0601a"
 }
